@@ -2,9 +2,7 @@
   - type: web
     name: shl-assessment-agent
     env: python
+    pythonVersion: 3.10.0
     buildCommand: pip install -r requirements.txt
     startCommand: python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /health
-    envVars:
-      - key: PYTHON_VERSION
-        value: 3.10.0
