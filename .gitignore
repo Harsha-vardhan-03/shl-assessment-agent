@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+venv/
+.env
+.vscode/
+data/embeddings/
+notebooks/
+tests/
+GenAI_SampleConversations/
+run.ps1
+Dockerfile
